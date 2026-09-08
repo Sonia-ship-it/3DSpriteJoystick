@@ -4,6 +4,8 @@ from pygame.locals import *
 from OpenGL.GL import *
 from OpenGL.GLU import *
 
+import utils.transport
+import utils.session
 PORT = "COM6"
 BAUD = 9600
 
